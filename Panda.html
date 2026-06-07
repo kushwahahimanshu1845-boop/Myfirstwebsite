@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title><style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header img{
+    border-radius:50%;
+    margin-top:10px;
+    border:3px solid white;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00f2fe;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+section{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#0077cc;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+
+ul,ol{
+    margin-left:25px;
+}
+
+.media{
+    text-align:center;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input,select,textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+footer{
+    text-align:center;
+    background:#222;
+    color:white;
+    padding:15px;
+    margin-top:20px;
+}
+
+@media(max-width:600px){
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    table{
+        font-size:14px;
+    }
+}
+</style></head><body><header>
+    <h1>My Portfolio</h1>
+    <h3>Himanshu Maurya</h3>
+    <h6>Class 12th Student</h6><img src="https://picsum.photos/120" alt="Profile Photo">
+
+</header><nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+</nav><div class="container"><section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! My name is Himanshu Maurya. I am learning HTML in Class 12th.
+        I like Web Designing, Programming and Technology.
+    </p>
+</section><section id="education">
+    <h2>Education</h2><table>
+    <tr>
+        <th>Class</th>
+        <th>School</th>
+        <th>Percentage</th>
+    </tr>
+
+    <tr>
+        <td>10th</td>
+        <td>School Name</td>
+        <td>90%</td>
+    </tr>
+
+    <tr>
+        <td>11th</td>
+        <td>College Name</td>
+        <td>85%</td>
+    </tr>
+</table>
+
+</section><section>
+    <h2>Skills</h2><ul>
+    <li>HTML</li>
+    <li>Chess Player</li>
+    <li>Free Fire Player</li>
+</ul>
+
+</section><section>
+    <h2>Projects</h2><ol>
+    <li>Portfolio Website</li>
+    <li>Drawing</li>
+    <li>Online Quiz</li>
+</ol>
+
+</section><section class="media">
+    <h2>Audio</h2><audio controls>
+    <source src="" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+<br><br>
+
+<h2>Video</h2>
+
+<video controls width="300">
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+</video>
+
+</section><section id="contact">
+    <h2>Contact Me</h2><form>
+
+    <input type="text" placeholder="Your Name">
+
+    <input type="email" placeholder="xyz@gmail.com">
+
+    <input type="number" placeholder="91777xxxxx">
+
+    <label>
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+    </label>
+
+    <select>
+        <option>Nallasopara</option>
+        <option>Vasai</option>
+        <option>Virar</option>
+    </select>
+
+    <textarea rows="5" placeholder="Your Address"></textarea>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</section></div><footer>
+    © 2026 Himanshu Maurya | Portfolio Website
+</footer></body>
+</html>
